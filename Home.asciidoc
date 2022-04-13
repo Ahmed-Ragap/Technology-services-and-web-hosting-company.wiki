@@ -1,17 +1,14 @@
 # Live Demo
 
-# [https://technology-services-and-web-hosting-company.netlify.app/](https://technology-services-and-web-hosting-company.netlify.app/)
+# [https://technology-services-and-web-hosting-company.netlify.app/]
 
 
 # __Details__
 
-***
-
 ### this website is about a web hosting company and technology services
 
 
-
- # tools I used _________________________________
+# tools I used  _________________________________
 
 # 1. html5
 # 2. css3
